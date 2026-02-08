@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Shop - index</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f6f8;
+        }
+
+        /* ================= NAVBAR ================= */
+        header {
+            background: #111;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            
+        }
+
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        header a:hover {
+            color: wheat;
+            border-bottom: 2px solid wheat;
+        }
+
+        /* ================= HERO ================= */
+        .hero {
+            width: 100%;
+            height: 400px;
+            background: url("https://images.unsplash.com/photo-1518441902113-f3c6ad5d3d7a") center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-text {
+            position: absolute;
+            bottom: 60px;
+            left: 60px;
+            color: white;
+        }
+
+        .hero-text h1 {
+            font-size: 46px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+        }
+
+        .hero-text button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background: white;
+            cursor: pointer;
+        }
+
+        /* ================= BIG BANNERS ================= */
+        .big-banner {
+            width: 100%;
+            height: 400px;
+            margin: 40px 0;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .banner-text {
+            position: absolute;
+            bottom: 40px;
+            left: 60px;
+            color: white;
+        }
+
+        .banner-text h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .banner-text p {
+            font-size: 18px;
+        }
+
+        .banner-text button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* ================= PRODUCTS ================= */
+        h2.section-title {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 32px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        .product {
+            width: 30%;
+            float: left;
+            margin: 1.5%;
+            background: white;
+            padding: 15px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .product button {
+            padding: 8px 15px;
+            background: #111;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background: #333;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        /* ================= BIG FOOTER ================= */
+        .big-footer {
+            background: #111;
+            color: #ccc;
+            padding: 50px 0;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            width: 90%;
+            margin: auto;
+        }
+
+        .footer-box {
+            width: 30%;
+            float: left;
+            margin: 1.5%;
+        }
+
+        .footer-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p,
+        .footer-box a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            color: #777;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+    <a href="index.html">Home</a>
+    <a href="shopping.html">Shop</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>Premium Audio Experience</h1>
+        <p>Feel the sound. Live the music.</p>
+        <button>Shop Now</button>
+    </div>
+</div>
+
+<!-- ================= BIG IMAGE SECTIONS ================= -->
+<div class="big-banner" style="background-image:url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f');">
+    <div class="banner-text">
+        <h2>Designed for Comfort</h2>
+        <p>Perfect for long listening sessions</p>
+        <button>Explore</button>
+    </div>
+</div>
+
+<div class="big-banner" style="background-image:url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8');">
+    <div class="banner-text">
+        <h2>Crystal Clear Sound</h2>
+        <p>Engineered for performance</p>
+        <button>View Products</button>
+    </div>
+</div>
+
+<!-- ================= PRODUCTS ================= -->
+<h2 class="section-title">Featured Products</h2>
+
+<div class="container">
+
+    <div class="product">
+        <img src="QCUH_SF_PDP_Gallery_WhiteSmoke_x2_1_1.png" alt="Headphones">
+        <h3>Wireless Headphones</h3>
+        <div class="price">₹2,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="3.png" alt="Headphones">
+        <h3>HeadPhone</h3>
+        <div class="price">₹3,499</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="4.webp" alt="Headphones">
+        <h3>Over-Ear Headphones</h3>
+        <div class="price">₹14,999</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="clear"></div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="big-footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>About Us</h3>
+            <p>We deliver premium products with high quality and great design.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="shopping.html">Shop</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>Email: contact@example.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>India</p>
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="footer-bottom">
+            © 2026 My Shop. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

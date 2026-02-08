@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shopping Shop</title>
+    <style>
+        body {
+            background-color: #f7f3ee;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background-color: #333; 
+            padding: 20px 0;        /* Space above and below links */
+            text-align: center;     /* Centers the whole nav group */
+        }
+
+        /* 2. Style the Links */
+        .navchange a {
+            color: white;           
+            text-decoration: none;  
+            margin: 0 15px;         
+            font-family: sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            transition: 0.3s;       
+        }
+
+        /* 3. The Hover Effect */
+        .navchange a:hover {
+            color: wheat;           /* Changes color to match your sidebar theme */
+            border-bottom: 2px solid wheat; /* Adds a nice indicator line */
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            margin-top: 50px;
+        }
+
+        /* Left product image */
+        .left {
+            width: 40%;
+            float: left;
+        }
+
+        .left img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Right content */
+        .right {
+            width: 55%;
+            float: right;
+        }
+
+        .right h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 22px;
+            color: green;
+            margin-bottom: 15px;
+        }
+
+        .right p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        .big-footer {
+            background: #111;
+            color: #ccc;
+            padding: 50px 0;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            width: 90%;
+            margin: auto;
+        }
+
+        .footer-box {
+            width: 30%;
+            float: left;
+            margin: 1.5%;
+        }
+
+        .footer-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p,
+        .footer-box a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            color: #777;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <header>
+         <nav class="navchange">
+            <a href="index.html">index</a>
+            <a href="shopping.html">Shopping</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+
+        </nav>
+    </header>
+
+<div class="container">
+
+    <div class="left">
+        <img src="QCUH_SF_PDP_Gallery_WhiteSmoke_x2_1_1.png" alt="Headphones">
+
+    </div>
+
+    <div class="right">
+        <h1>Wireless Headphones</h1>
+        <div class="price">₹2,999</div>
+
+        <p>
+            Experience high-quality sound with our wireless headphones.
+            Designed for comfort and long-lasting battery life.
+        </p>
+
+        <p>
+            Perfect for music, gaming, and online classes.
+        </p>
+
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="clear"></div>
+
+</div>
+
+
+        <footer class="big-footer">
+            <div class="footer-container">
+
+                <div class="footer-box">
+                    <h3>About Us</h3>
+                    <p>We deliver premium products with high quality and great design.</p>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="shopping.html">Shop</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="about.html">About</a>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Contact</h3>
+                    <p>Email: contact@example.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <p>India</p>
+                </div>
+
+                <div class="clear"></div>
+
+                <div class="footer-bottom">
+                    © 2026 My Shop. All Rights Reserved.
+                </div>
+
+            </div>
+        </footer>
+
+</body>
+</html>
